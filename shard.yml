@@ -1,0 +1,10 @@
+name: ara4182
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Young Pets Caregiver — Daily-care assistant for young pets with a checklist, notes and warning signs (ARA 4182, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4182:
+    main: src/main.cr
